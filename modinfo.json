@@ -1,0 +1,17 @@
+{
+  "type": "code",
+  "modid": "racialabilityxskillshungerfix",
+  "name": "Racial Ability + xSkills Hunger Bar Fix",
+  "authors": [ "OBOSSANYI_ENOT" ],
+  "description": "Fixes max hunger bar conflicts between Racial Ability, Player Model Library and xSkills Fork.",
+  "version": "1.0.0",
+  "dependencies": {
+    "game": "1.22.3",
+    "xskillsfork": "1.0.5",
+    "playermodellib": "1.15.1",
+    "racialability": "0.2.5"
+  },
+  "side": "Universal",
+  "requiredOnClient": false,
+  "requiredOnServer": true
+}
